@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Sistem Manajemen Transportasi</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+    <div class="container">
+        <h1>Sistem Manajemen Transportasi</h1>
+
+        <form id="formPelanggan">
+
+            <input type="text" id="nama" placeholder="Nama Pelanggan" required>
+
+            <input type="number" id="telepon" placeholder="Nomor Telepon" required>
+
+            <select aria-label="pilihKendaraan" id="kendaraan" required>
+                <option value="" selected hidden>Select an Option</option>
+                <option value="Mobil">Mobil</option>
+                <option value="Motor">Motor</option>
+                <option value="Bus">Bus</option>
+                <option value="Van">Van</option>
+            </select>
+            
+            <button type="submit">Sewa</button>
+        </form>
+
+        <table>
+            <thead>
+                <tr>
+                    <th>Nama Pelanggan</th>
+                    <th>Nomor Telepon</th>
+                    <th>Kendaraan Disewa</th>
+                </tr>
+            </thead>
+            <tbody id="daftarPelanggan">
+            </tbody>
+        </table>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
